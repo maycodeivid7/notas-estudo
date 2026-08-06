@@ -17,6 +17,13 @@ app.get("/testejson", (req, res) => {
   res.json({ message: "Olá, Mundo!" });
 });
 
+app.get("/parametros/:id", (req, res) => {
+  //const { id } = req.params;
+  const id = Number(req.params.id);
+  const nome = req.query.nome; // Acessando o parâmetro de consulta "nome" da URL http://localhost:3000/parametros/2?nome=Mayco
+  res.json({ message: `Tudo funcionando corretamente! ID: ${id}, Nome: ${nome}`, ID: id, Nome: nome });
+});
+
 app.listen(port, () => {
   console.log(`Servidor rodando em http://localhost:${port}`);
 });
