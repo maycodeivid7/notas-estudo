@@ -1,0 +1,21 @@
+{
+  "name": "notas-estudo",
+  "version": "1.0.0",
+  "description": "Exercicios Node",
+  "homepage": "https://github.com/maycodeivid7/notas-estudo#readme",
+  "bugs": {
+    "url": "https://github.com/maycodeivid7/notas-estudo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maycodeivid7/notas-estudo.git"
+  },
+  "license": "MIT",
+  "author": "Mayco Deivid",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "test": "jest"
+  }
+}
