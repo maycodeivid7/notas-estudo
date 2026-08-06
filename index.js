@@ -13,6 +13,10 @@ app.get("/", (req, res) => {
   res.send("Olá, Mundo!");
 });
 
+app.get("/testejson", (req, res) => {
+  res.json({ message: "Olá, Mundo!" });
+});
+
 app.listen(port, () => {
   console.log(`Servidor rodando em http://localhost:${port}`);
 });
