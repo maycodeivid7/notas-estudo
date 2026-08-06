@@ -17,5 +17,8 @@
   "scripts": {
     "dev": "node index.js",
     "test": "jest"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
   }
 }
