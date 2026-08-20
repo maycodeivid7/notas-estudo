@@ -19,7 +19,7 @@ app.get("/testejson", (req, res) => {
 
 app.get("/parametros/:id", (req, res) => {
   //const { id } = req.params;
-  const id = Number(req.params.id);
+  const id = Number(req.params.id); // Acessando o parâmetro de rota "id" da URL http://localhost:3000/parametros/2
   const nome = req.query.nome; // Acessando o parâmetro de consulta "nome" da URL http://localhost:3000/parametros/2?nome=Mayco
   res.json({ message: `Tudo funcionando corretamente! ID: ${id}, Nome: ${nome}`, ID: id, Nome: nome });
 });
